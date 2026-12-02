@@ -11,6 +11,9 @@
     "type": "git",
     "url": "https://github.com/jackyzha0/quartz.git"
   },
+
+  
+
   "scripts": {
     "quartz": "./quartz/bootstrap-cli.mjs",
     "build": "npx quartz build && cp public/static/robots.txt public/ && cp public/static/icon.png public/",
@@ -21,7 +24,7 @@
     "profile": "0x -D prof ./quartz/bootstrap-cli.mjs build --concurrency=1"
   },
   "engines": {
-    "node": "20.x"
+    "node": "26.x"
   },
   "keywords": [
     "site generator",
